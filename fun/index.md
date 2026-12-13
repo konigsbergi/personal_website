@@ -1,4 +1,3 @@
-
 ---
 title: Fun
 nav:
