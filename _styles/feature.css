@@ -45,9 +45,26 @@
     max-width: 400px;
   }
 }
-img[src$="headshot.jpg"] {
-  object-fit: contain !important;
-  object-position: center !important;
+/* Custom homepage headshot */
+.feature-image:has(img[src$="headshot.jpg"]) {
+  width: 32%;
+  max-width: 300px;
+  aspect-ratio: auto;
+  border-radius: 12px;
+}
+
+.feature-image img[src$="headshot.jpg"] {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Mobile layout */
+@media (max-width: 800px) {
+  .feature-image:has(img[src$="headshot.jpg"]) {
+    width: 100%;
+    max-width: 280px;
+  }
 }
 
 /*# sourceMappingURL=feature.css.map */
