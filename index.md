@@ -29,7 +29,6 @@ and identification of determinants of disease progression.
 
 {% include feature.html
   image="images/headshot.jpg"
-  title="About me"
   text=text
 %}
 
