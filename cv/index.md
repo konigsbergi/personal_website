@@ -2,7 +2,6 @@
 title: CV
 nav:
   order: 3
-  tooltip: Curriculum vitae and academic background
 ---
 
 # Curriculum Vitae
