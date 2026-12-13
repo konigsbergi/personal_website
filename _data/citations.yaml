@@ -20,7 +20,7 @@
   - Russell P Bowler
   - Leslie A Lange
   - Katerina J Kechris
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2024-02-28'
   link: https://doi.org/gtt588
   type: paper
@@ -172,7 +172,7 @@
   - Katherine Pratte
   - Yonghua Zhuang
   - Katerina Kechris
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2023-11-21'
   link: https://doi.org/gtt589
   image: https://www.biorxiv.org/content/biorxiv/early/2024/04/07/2023.11.20.567893/F2.large.jpg
@@ -252,7 +252,7 @@
   - Zilin Li
   - Zhonghua Liu
   - Xihong Lin
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2023-11-02'
   link: https://doi.org/gtt6d6
   tags:
@@ -381,7 +381,7 @@
   - Li Li
   - Lisa A. Maier
   - Ivana V. Yang
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2023-01-27'
   link: https://doi.org/gtt59d
   image: https://www.biorxiv.org/content/biorxiv/early/2023/01/27/2023.01.26.525601/F4.large.jpg
@@ -472,9 +472,10 @@
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1164/rccm.202110-2308OC
-  title: Colocalization of Gene Expression and DNA Methylation with Genetic Risk Variants
-    Supports Functional Roles of <i>MUC5B</i> and <i>DSP</i> in Idiopathic Pulmonary
-    Fibrosis
+  title: "Colocalization of Gene Expression and DNA Methylation with Genetic Risk\
+    \ Variants Supports Functional Roles of\n                    <i>MUC5B</i>\n  \
+    \                  and\n                    <i>DSP</i>\n                    in\
+    \ Idiopathic Pulmonary Fibrosis"
   authors:
   - Raphael Borie
   - Jonathan Cardwell
@@ -501,7 +502,7 @@
   - David A. Schwartz
   - Ivana V. Yang
   publisher: American Journal of Respiratory and Critical Care Medicine
-  date: '2022-11-15'
+  date: '2022-11-01'
   link: https://doi.org/gtt59g
   image: https://www.atsjournals.org/na101/home/literatum/publisher/thoracic/journals/content/ajrccm/2022/ajrccm.2022.206.issue-10/rccm.202110-2308oc/20221102/images/large/rccm.202110-2308ocf1.jpeg
   tags:
@@ -711,7 +712,7 @@
   - Ivana V. Yang
   - David A. Schwartz
   publisher: American Journal of Respiratory and Critical Care Medicine
-  date: '2020-11-15'
+  date: '2020-11-01'
   link: https://doi.org/ghk69k
   tags:
   - transcriptomics
