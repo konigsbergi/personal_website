@@ -10,13 +10,9 @@ nav:
 **Iain R. Konigsberg, Ph.D.**
 
 Research Scientist
-
 Department of Biomedical Informatics
-
 University of Colorado - Anschutz | School of Medicine
-
 1890 N. Revere Court
-
 Aurora, CO 80045
 
 {% include button.html
