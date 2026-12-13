@@ -1,125 +1,405 @@
-- id: doi:10.1101/2024.02.26.24303069
-  type: paper
-  description: We identified sparse networks of proteins associated with FEV1, emphysema, and smoking status in the COPDGene study. We performed genome-wide association studies on summary measures of these networks. 
-  image: https://www.medrxiv.org/content/medrxiv/early/2024/02/28/2024.02.26.24303069/F5.large.jpg
+# Iain R. Konigsberg, Ph.D. — citation sources
+# Curated 2026-12-12
+# Journal papers, reviews, editorials, named consortium contributions,
+# and preprints without a verified journal version are included.
+# Conference abstracts/posters and duplicate preprint versions are omitted.
+# The year headings group issue/publication years; Manubot supplies display dates.
+
+# ===== 2026 =====
+
+# Hysong et al. — Social context and cardiometabolic risk (preprint)
+- id: "doi:10.64898/2026.10.27.26366625"
   tags:
-    - COPD
-    - proteomics
-    - genetics
+    - "genetics"
+    - "polygenic risk scores"
+    - "social determinants of health"
+    - "cardiometabolic disease"
+    - "preprint"
 
-- id: doi:10.1093/bioinformatics/btae148
+# Konigsberg et al. — COPD omic risk scores
+- id: "doi:10.1186/s12931-026-03890-1"
   tags:
-    - genetics
-    - software
+    - "COPD"
+    - "multi-omics"
+    - "omic risk scores"
+    - "proteomics"
+    - "transcriptomics"
+    - "metabolomics"
+    - "risk prediction"
+    - "first author"
 
-- id: doi:10.1101/2023.11.20.567893
-  image: https://www.biorxiv.org/content/biorxiv/early/2024/04/07/2023.11.20.567893/F2.large.jpg
-  tags: 
-    - software
-
-- id: doi:10.1101/2023.10.30.564764
+# Hussein et al. — MT-LLE (preprint)
+- id: "doi:10.64898/2026.08.24.746083"
   tags:
-    - genetics
-    - software
+    - "multi-omics"
+    - "methods"
+    - "longitudinal modeling"
+    - "machine learning"
+    - "preprint"
 
-- id: doi:10.1111/acel.14025
-  image: https://onlinelibrary.wiley.com/cms/asset/ba5b26aa-12b7-4099-b6f9-6a0737fb4fea/acel14025-fig-0001-m.jpg
+# Hysong et al. — SDoH-based disease prediction in All of Us
+- id: "doi:10.1038/s44528-026-00018-1"
   tags:
-    - methylation
+    - "social determinants of health"
+    - "risk prediction"
+    - "epidemiology"
 
-- id: doi:10.1002/ajpa.24842
-  tags: 
-    - software
-
-- id: doi:10.3390/nu15163588
-  image: https://www.mdpi.com/nutrients/nutrients-15-03588/article_deploy/html/images/nutrients-15-03588-g002.png
+# Arnold et al. — Integrated epigenetics for COVID-19 severity prediction
+- id: "doi:10.1186/s40246-026-01017-7"
   tags:
-    - methylomics
-    - microbiome
+    - "COVID-19"
+    - "methylomics"
+    - "risk prediction"
 
-- id: doi:10.1038/s41598-023-34866-6
+# Yeo et al. — Multi-omic modeling of BMI response (online July 2026)
+- id: "doi:10.1080/19490976.2026.2696645"
   tags:
-    - proteomics
-    - genetics
+    - "multi-omics"
+    - "obesity"
+    - "metabolomics"
+    - "microbiome"
 
-- id: doi:10.1101/2023.01.26.525601
-  image: https://www.biorxiv.org/content/biorxiv/early/2023/01/27/2023.01.26.525601/F4.large.jpg
+# Zhang et al. — Multi-trait polygenic scores for COPD
+- id: "doi:10.1172/jci.insight.199951"
   tags:
-    - methylomics
-    - transcriptomics
+    - "COPD"
+    - "genetics"
+    - "polygenic risk scores"
+    - "proteomics"
+    - "risk prediction"
 
-- id: doi:10.1038/s41366-022-01240-x
-  image: https://www.ncbi.nlm.nih.gov/pmc/articles/instance/9990473/bin/nihms-1877748-f0002.jpg
+# Cromer et al. — PRS and SDoH best practices
+- id: "doi:10.1016/j.ajhg.2026.02.007"
   tags:
-    - transcriptomics
+    - "genetics"
+    - "polygenic risk scores"
+    - "social determinants of health"
+    - "review"
 
-- id: doi:10.1165/rcmb.2022-0077OC
-  image: https://www.atsjournals.org/na101/home/literatum/publisher/thoracic/journals/content/ajrcmb/2022/ajrcmb.2022.67.issue-6/rcmb.2022-0077oc/20221126/images/large/rcmb.2022-0077ocf4.jpeg
+# Ferrier et al. — BMI EWAS (online December 2025; 2026 issue)
+- id: "doi:10.1016/j.xhgg.2025.100552"
   tags:
-    - proteomics
-    - transcriptomics
-    - methylomics
+    - "methylomics"
+    - "obesity"
+    - "epidemiology"
 
-- id: doi:10.1186/s40246-022-00401-3
-  tags: 
-    - methylomics
+# ===== 2025 =====
 
-- id: doi:10.1164/rccm.202110-2308OC
-  image: https://www.atsjournals.org/na101/home/literatum/publisher/thoracic/journals/content/ajrccm/2022/ajrccm.2022.206.issue-10/rccm.202110-2308oc/20221102/images/large/rccm.202110-2308ocf1.jpeg
+# Smith et al. — Population descriptors in PRS
+- id: "doi:10.1038/s41588-025-02395-9"
   tags:
-    - transcriptomics
-    - methylomics
-    - genetics
+    - "genetics"
+    - "polygenic risk scores"
+    - "population descriptors"
+    - "review"
 
-- id: doi:10.1093/molbev/msac081
-
-- id: doi:10.1165/rcmb.2022-0125ED
+# Kwan et al. — Macrophage particle shape
+- id: "doi:10.1002/adhm.202501348"
   tags:
-    - editorial
+    - "immunology"
+    - "macrophages"
 
-- id: doi:10.1038/s43856-021-00042-y
-  image: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-021-00042-y/MediaObjects/43856_2021_42_Fig2_HTML.png?as=webp
+# Konigsberg and Warburton — Air pollution and ILD editorial
+- id: "doi:10.1164/rccm.202505-1139ED"
   tags:
-    - methylomics
+    - "interstitial lung disease"
+    - "methylomics"
+    - "environment"
+    - "editorial"
+    - "first author"
 
-#might have skipped an important one here...
-
-- id: doi:10.1183/16000617.0076-2021
-  tags: 
-    - review
-
-- id: doi:10.1165/rcmb.2020-0546OC
-  image: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525208/bin/rcmb.2020-0546OCf4a.jpg
-  tags: 
-    - proteomics
-    - transcriptomics
-    - methylomics
-
-- id: doi:10.1002/oby.23127
-  tags: 
-    - methylomics
-    - metabolomics
-    - microbiome
-    
-- id: doi:10.1183/13993003.03794-2020
+# Tukpah et al. — Race, exposures and interstitial lung abnormalities
+- id: "doi:10.1164/rccm.202504-0797RL"
   tags:
-    - scRNA-Seq
-    - ATAC-Seq
+    - "interstitial lung disease"
+    - "environment"
+    - "epidemiology"
 
-- id: doi:10.1016/j.chest.2020.07.050
+# Guo et al. — Type 2 diabetes PRS across contexts (consortium collaborator)
+- id: "doi:10.1038/s41467-025-63546-4"
   tags:
-    - editorial
-    
-- id: doi:10.1164/rccm.202001-0134OC
-  tags:
-    - transcriptomics
+    - "genetics"
+    - "polygenic risk scores"
+    - "diabetes"
+    - "consortium"
 
-- id: doi:10.1038/s41467-019-08469-7
+# Kakar et al. — Kidney disease PRS and hypertension
+- id: "doi:10.1186/s12882-025-04425-4"
   tags:
-    - genetics
+    - "genetics"
+    - "polygenic risk scores"
+    - "kidney disease"
+    - "hypertension"
 
-- id: doi:10.1165/rcmb.2018-0177OC
+# Selvaraj et al. — WGS and LDL cholesterol
+- id: "doi:10.1186/s13059-025-03698-0"
   tags:
-    - transcriptomics
-    - methylomics
+    - "genetics"
+    - "whole-genome sequencing"
+    - "cardiometabolic disease"
+
+# Harrall et al. — GLP-1R variants and childhood metabolic traits
+- id: "doi:10.1210/clinem/dgae880"
+  tags:
+    - "genetics"
+    - "diabetes"
+    - "obesity"
+
+# Khan et al. — Population descriptor data model
+- id: "doi:10.1016/j.ajhg.2025.05.011"
+  tags:
+    - "genetics"
+    - "population descriptors"
+    - "methods"
+    - "review"
+
+# Harrall et al. — GLP-1R, gestational diabetes and offspring BMI
+- id: "doi:10.2337/dc25-0194"
+  tags:
+    - "genetics"
+    - "diabetes"
+    - "obesity"
+
+# Vargas et al. — Ancestry calibration of PRS (preprint)
+- id: "doi:10.1101/2025.06.18.25329573"
+  tags:
+    - "genetics"
+    - "polygenic risk scores"
+    - "calibration"
+    - "risk prediction"
+    - "preprint"
+
+# Dalapati et al. — Context-specific eQTLs in COVID-19 and IPF
+- id: "doi:10.1016/j.xhgg.2025.100410"
+  tags:
+    - "genetics"
+    - "transcriptomics"
+    - "COVID-19"
+    - "interstitial lung disease"
+
+# Li et al. — Multi-trait rare variant testing
+- id: "doi:10.1038/s43588-024-00764-8"
+  tags:
+    - "genetics"
+    - "whole-genome sequencing"
+    - "methods"
+
+# Stoneman et al. — Summix2 (consortium collaborator)
+- id: "doi:10.1016/j.ajhg.2024.12.007"
+  tags:
+    - "genetics"
+    - "population structure"
+    - "methods"
+    - "consortium"
+
+# ===== 2024 =====
+
+# Moll et al. — Genetic and transcriptional COPD subtypes
+- id: "doi:10.1016/j.ebiom.2024.105429"
+  tags:
+    - "COPD"
+    - "genetics"
+    - "transcriptomics"
+    - "polygenic risk scores"
+
+# Waldrop et al. — Cord blood DNA methylation
+- id: "doi:10.1080/17501911.2024.2408217"
+  tags:
+    - "methylomics"
+    - "pediatrics"
+    - "review"
+
+# Moll et al. — Protein risk scores for mortality
+- id: "doi:10.1038/s41598-024-71714-7"
+  tags:
+    - "COPD"
+    - "proteomics"
+    - "omic risk scores"
+    - "mortality"
+
+# Konigsberg et al. — Proteomic networks in COPD
+- id: "doi:10.1186/s12864-024-10619-1"
+  tags:
+    - "COPD"
+    - "proteomics"
+    - "genetics"
+    - "network analysis"
+    - "first author"
+
+# Liu et al. — SmCCNet 2.0
+- id: "doi:10.1186/s12859-024-05900-9"
+  tags:
+    - "multi-omics"
+    - "network analysis"
+    - "methods"
+    - "software"
+
+# Konigsberg et al. — Sarcoidosis BAL multi-omics
+- id: "doi:10.1186/s12931-024-02919-7"
+  tags:
+    - "sarcoidosis"
+    - "multi-omics"
+    - "transcriptomics"
+    - "first author"
+
+# Hou et al. — Admix-kit (consortium collaborator)
+- id: "doi:10.1093/bioinformatics/btae148"
+  tags:
+    - "genetics"
+    - "methods"
+    - "software"
+    - "consortium"
+
+# Jankowski et al. — Skeletal muscle DNA methylation (online 2023)
+- id: "doi:10.1111/acel.14025"
+  tags:
+    - "methylomics"
+    - "exercise"
+    - "HIV"
+
+# ===== 2023 =====
+
+# Abulnoor et al. — TestDimorph
+- id: "doi:10.1002/ajpa.24842"
+  tags:
+    - "sexual dimorphism"
+    - "methods"
+    - "software"
+
+# Hill EB et al. — Microbiome, epigenome and dietary intervention
+- id: "doi:10.3390/nu15163588"
+  tags:
+    - "multi-omics"
+    - "methylomics"
+    - "microbiome"
+    - "obesity"
+
+# Hill AC et al. — Proteomics privacy
+- id: "doi:10.1038/s41598-023-34866-6"
+  tags:
+    - "proteomics"
+    - "privacy"
+    - "ethics"
+
+# Vargas et al. — BMI-associated gene expression in MESA (online 2022)
+- id: "doi:10.1038/s41366-022-01240-x"
+  tags:
+    - "transcriptomics"
+    - "obesity"
+    - "epidemiology"
+
+# ===== 2022 =====
+
+# Li et al. — Chronic beryllium disease BAL multi-omics
+- id: "doi:10.1165/rcmb.2022-0077OC"
+  tags:
+    - "multi-omics"
+    - "chronic beryllium disease"
+    - "immunology"
+
+# Borie et al. — IPF expression and methylation colocalization
+- id: "doi:10.1164/rccm.202110-2308OC"
+  tags:
+    - "interstitial lung disease"
+    - "genetics"
+    - "methylomics"
+    - "transcriptomics"
+
+# Arnold et al. — Asymptomatic COVID-19 epigenetics
+- id: "doi:10.1186/s40246-022-00401-3"
+  tags:
+    - "methylomics"
+    - "COVID-19"
+
+# Konigsberg and Yang — COPD macrophage methylation editorial
+- id: "doi:10.1165/rcmb.2022-0125ED"
+  tags:
+    - "COPD"
+    - "methylomics"
+    - "editorial"
+    - "first author"
+
+# Pan et al. — Salmonella mutation and transcript error rates
+- id: "doi:10.1093/molbev/msac081"
+  tags:
+    - "genetics"
+    - "microbiology"
+
+# ===== 2021 =====
+
+# Konigsberg et al. — Host methylation and COVID-19 outcomes
+- id: "doi:10.1038/s43856-021-00042-y"
+  tags:
+    - "methylomics"
+    - "COVID-19"
+    - "risk prediction"
+    - "first author"
+
+# Konigsberg et al. — IPF molecular signatures
+- id: "doi:10.1165/rcmb.2020-0546OC"
+  tags:
+    - "interstitial lung disease"
+    - "multi-omics"
+    - "proteomics"
+    - "transcriptomics"
+    - "methylomics"
+    - "first author"
+
+# Konigsberg et al. — Epigenetics and sarcoidosis review
+- id: "doi:10.1183/16000617.0076-2021"
+  tags:
+    - "sarcoidosis"
+    - "methylomics"
+    - "review"
+    - "first author"
+
+# Liao et al. — Single-cell macrophage transcription
+- id: "doi:10.1183/13993003.03794-2020"
+  tags:
+    - "sarcoidosis"
+    - "chronic beryllium disease"
+    - "single-cell RNA-seq"
+    - "transcriptomics"
+
+# Siebert et al. — Multi-omic predictors of weight loss
+- id: "doi:10.1002/oby.23127"
+  tags:
+    - "multi-omics"
+    - "methylomics"
+    - "metabolomics"
+    - "microbiome"
+    - "obesity"
+
+# ===== 2020 =====
+
+# Furusawa et al. — Hypersensitivity pneumonitis molecular signatures
+- id: "doi:10.1164/rccm.202001-0134OC"
+  tags:
+    - "interstitial lung disease"
+    - "transcriptomics"
+
+# Konigsberg and Yang — Atopic asthma epigenetics editorial
+- id: "doi:10.1016/j.chest.2020.07.050"
+  tags:
+    - "asthma"
+    - "methylomics"
+    - "editorial"
+    - "first author"
+
+# ===== 2019 =====
+
+# Daya et al. — Asthma genetics in African-admixed populations (consortium collaborator)
+- id: "doi:10.1038/s41467-019-08469-7"
+  tags:
+    - "asthma"
+    - "genetics"
+    - "consortium"
+
+# Yang et al. — Lung immune cell DNA methylation
+- id: "doi:10.1165/rcmb.2018-0177OC"
+  tags:
+    - "methylomics"
+    - "transcriptomics"
+    - "sarcoidosis"
+    - "chronic beryllium disease"
 
