@@ -2,7 +2,6 @@
 title: Teaching & Service
 nav:
   order: 4
-  tooltip: Professional leadership, teaching, and outreach
 ---
 
 # Teaching, Leadership, and Service
