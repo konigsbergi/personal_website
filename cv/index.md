@@ -8,7 +8,7 @@ nav:
 
 {% include button.html
   link="files/KonigsbergCV_GitHub_12_2026.pdf"
-  text="Download CV (PDF)"
+  text="View CV (PDF)"
   icon="fa-solid fa-file-pdf"
 %}
 
