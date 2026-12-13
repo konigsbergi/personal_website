@@ -2,7 +2,6 @@
 title: Publications
 nav:
   order: 1
-  tooltip: Selected and complete publications
 ---
 
 # {% include icon.html icon="fa-solid fa-book" %} Publications
