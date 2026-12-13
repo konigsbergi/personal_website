@@ -388,13 +388,6 @@
 
 # ===== 2019 =====
 
-# Daya et al. — Asthma genetics in African-admixed populations (consortium collaborator)
-- id: "doi:10.1038/s41467-019-08469-7"
-  tags:
-    - "asthma"
-    - "genetics"
-    - "consortium"
-
 # Yang et al. — Lung immune cell DNA methylation
 - id: "doi:10.1165/rcmb.2018-0177OC"
   tags:
