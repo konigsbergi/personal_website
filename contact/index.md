@@ -13,9 +13,7 @@ Research Scientist
 
 Department of Biomedical Informatics
 
-University of Colorado School of Medicine
-
-University of Colorado Anschutz Medical Campus
+University of Colorado - Anschutz | School of Medicine
 
 1890 N. Revere Court
 
