@@ -1,47 +1,166 @@
-- title: Cool Dataset
-  subtitle: a subtitle
+# Each card's image initially uses the existing template image.
+# The commented suggested image filenames are optional: upload actual
+# figures first, then replace the active image path.
+# Links are to representative public research outputs, not necessarily
+# the only papers associated with a research theme.
+# Featured projects appear in the primary research section; other projects
+# can be displayed by the existing template's secondary project list.
+
+# Suggested image: images/projects/omic-risk-scores.png
+- title: Omic Risk Scores for COPD
+  subtitle: Precision pulmonary medicine
   group: featured
   image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  link: https://doi.org/10.1186/s12931-026-03890-1
+  description: >-
+    Developing single- and multi-omic risk scores to characterize COPD
+    heterogeneity and predict clinically relevant outcomes. This work integrates
+    blood-based proteomic, metabolomic, and transcriptomic data with clinical
+    and imaging phenotypes, with evaluation across COPDGene, SPIROMICS, and MESA.
   tags:
-    - resource
+    - COPD
+    - multi-omics
+    - omic risk scores
+    - risk prediction
 
-- title: Cool Package
-  subtitle: a subtitle
+# Suggested image: images/projects/emphysema-progression.png
+- title: Molecular Determinants of Emphysema Progression
+  subtitle: Longitudinal multi-omic modeling
   group: featured
   image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  link: https://doi.org/10.1093/ajrccm/aamag162.2024
+  description: >-
+    Investigating whether circulating proteins and metabolites capture
+    susceptibility to structural lung disease progression. I integrate longitudinal
+    CT imaging with multi-omic prediction and multiview learning to identify
+    molecular signatures of emphysema progression. Initial results were
+    presented at ATS 2026 (conference abstract).
   tags:
-    - resource
+    - COPD
+    - emphysema
+    - longitudinal modeling
+    - multi-omics
+    - imaging
 
-- title: Cool Tutorial
-  subtitle: a subtitle
+# Suggested image: images/projects/polygenic-risk.png
+- title: Polygenic Risk Prediction in COPD
+  subtitle: Multi-trait statistical genetics
+  group: featured
   image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  link: https://doi.org/10.1172/jci.insight.199951
+  description: >-
+    Developing and evaluating polygenic approaches that leverage genetic
+    susceptibility across correlated traits to improve prediction of COPD and
+    exacerbations. Collaborative work combines multi-cohort genetic analyses
+    with circulating protein data to investigate biological pathways and
+    potentially actionable molecular targets.
   tags:
-    - resource
-    - publication
+    - COPD
+    - polygenic risk scores
+    - statistical genetics
+    - proteomics
 
-- title: Cool Web App
-  subtitle: a subtitle
+# Suggested image: images/projects/social-determinants.png
+- title: Genetic and Social Determinants of Health
+  subtitle: Context-dependent risk and equitable prediction
+  group: featured
   image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  link: https://doi.org/10.1016/j.ajhg.2026.02.007
+  description: >-
+    Studying how genetic susceptibility, social conditions, and environmental
+    exposures jointly contribute to complex disease risk, with an emphasis on
+    respiratory health. Through collaborative research in the PRIMED Consortium,
+    I contribute to efforts to integrate social determinants of health into
+    genetic risk prediction and advance responsible interpretation across populations.
   tags:
-    - software
+    - social determinants of health
+    - polygenic risk scores
+    - genetic epidemiology
+    - health disparities
 
-- title: Cool Web Server
-  subtitle: a subtitle
+# Suggested image: images/projects/molecular-networks.png
+- title: Multi-omic Networks and Methods
+  subtitle: Systems biology and interpretable data integration
+  group: featured
   image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  link: https://doi.org/10.1186/s12864-024-10619-1
+  description: >-
+    Applying and extending integrative statistical methods to identify
+    molecular networks underlying complex disease. My work includes
+    characterizing COPD-associated proteomic networks and their genetic
+    regulation, as well as collaborative development of multi-omic network
+    inference and longitudinal modeling approaches.
   tags:
-    - software
+    - multi-omics
+    - network analysis
+    - systems biology
+    - methods
+
+# Suggested image: images/projects/interstitial-lung-disease.png
+- title: Molecular Signatures of Interstitial Lung Disease
+  subtitle: Integrative molecular epidemiology
+  group: additional
+  image: images/photo.jpg
+  link: https://doi.org/10.1165/rcmb.2020-0546OC
+  description: >-
+    Integrating genomic, transcriptomic, epigenomic, and proteomic information
+    to investigate mechanisms of fibrotic lung disease. This research includes
+    studies of idiopathic pulmonary fibrosis, molecular differences across
+    interstitial lung diseases, and the regulatory consequences of genetic
+    susceptibility.
+  tags:
+    - interstitial lung disease
+    - pulmonary fibrosis
+    - multi-omics
+    - epigenomics
+
+# Suggested image: images/projects/granulomatous-lung-disease.png
+- title: Multi-omics of Granulomatous Lung Disease
+  subtitle: Molecular signatures of pulmonary immune responses
+  group: additional
+  image: images/photo.jpg
+  link: https://doi.org/10.1186/s12931-024-02919-7
+  description: >-
+    Characterizing molecular and cellular signatures of sarcoidosis and chronic
+    beryllium disease using bronchoalveolar lavage samples. Integrative analyses
+    of molecular data aim to reveal immune pathways associated with disease
+    status, heterogeneity, and progression.
+  tags:
+    - sarcoidosis
+    - chronic beryllium disease
+    - multi-omics
+    - immunology
+
+# Suggested image: images/projects/covid-epigenetics.png
+- title: Epigenetic Biomarkers of Respiratory Infection
+  subtitle: Host-response signatures and clinical prediction
+  group: additional
+  image: images/photo.jpg
+  link: https://doi.org/10.1038/s43856-021-00042-y
+  description: >-
+    Investigating how host DNA methylation reflects susceptibility to respiratory
+    infection and differences in clinical outcomes. My collaborative research
+    on COVID-19 explores blood-based epigenomic signatures as biomarkers of
+    infection and severity.
+  tags:
+    - COVID-19
+    - epigenomics
+    - DNA methylation
+    - risk prediction
+
+# Suggested image: images/projects/cardiometabolic-health.png
+- title: Molecular Epidemiology of Cardiometabolic Traits
+  subtitle: Genetics, epigenomics, and metabolism
+  group: additional
+  image: images/photo.jpg
+  link: https://doi.org/10.1038/s41366-022-01240-x
+  description: >-
+    Collaborative studies of the molecular determinants of body mass index,
+    metabolic traits, and response to behavioral weight loss interventions.
+    This work uses transcriptomic, epigenomic, genetic, metabolomic, and
+    microbiome data to study complex cardiometabolic phenotypes.
+  tags:
+    - obesity
+    - cardiometabolic health
+    - multi-omics
+    - epidemiology
