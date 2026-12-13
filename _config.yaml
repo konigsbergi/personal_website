@@ -1,14 +1,17 @@
 # site properties and page defaults
-title: Iain Konigsberg
+title: Iain R. Konigsberg, Ph.D.
 subtitle: 
-description: My personal website for research and professional updates. 
+description: >-
+  Research scientist investigating the genetic and molecular
+  determinants of complex disease through statistical genetics,
+  multi-omics, and systems biology.
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
 
 # site social media and other links
 links:
-  email: iain.konigsberg@gmail.com
+  email: iain.konigsberg@cuanschutz.edu
   orcid: 0000-0001-7356-100X
   google-scholar: EKLAeRwAAAAJ
   github: konigsbergi
