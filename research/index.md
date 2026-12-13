@@ -2,26 +2,34 @@
 title: Publications
 nav:
   order: 1
-  tooltip: Published works
+  tooltip: Selected and complete publications
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Research
+# {% include icon.html icon="fa-solid fa-book" %} Publications
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-{% include section.html %}
-
-## Highlighted
-
-{% include citation.html lookup="Proteomic Networks" style="rich" %}
+My research spans statistical genetics, multi-omics,
+systems biology, and respiratory medicine, with an emphasis
+on integrating high-dimensional molecular data with
+clinical and imaging phenotypes.
 
 {% include section.html %}
 
-## All
+## Selected Publications
+
+{% include citation.html
+  lookup="Proteomic Networks"
+  style="rich"
+%}
+
+{% include section.html %}
+
+## All Publications
 
 {% include search-box.html %}
-
 {% include search-info.html %}
 
-{% include list.html data="citations" component="citation" style="rich" %}
+{% include list.html
+  data="citations"
+  component="citation"
+  style="rich"
+%}
