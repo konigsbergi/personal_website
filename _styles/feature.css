@@ -45,5 +45,9 @@
     max-width: 400px;
   }
 }
+img[src$="headshot.jpg"] {
+  object-fit: contain !important;
+  object-position: center !important;
+}
 
 /*# sourceMappingURL=feature.css.map */
